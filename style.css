@@ -1,0 +1,40 @@
+.box,.stu,.bju,.sty,.ghk {
+    height: 100px;
+    background-color:rgb(32, 32, 32);
+    width: 100px;
+    transition: width 0.2s ease, background-color 0.2s ease;
+    border-radius: 10px;
+}
+.box:hover, .stu:hover,.sty:hover,.bju:hover,.ghk:hover {
+    width: 400px;
+    background-color: blue;
+}
+.stu {   
+    background-color: aquamarine; 
+}
+.stu:hover {
+   
+    background-color: blanchedalmond;
+}
+.bju {
+    background-color: aqua; 
+}   
+.bju:hover{
+    
+    background-color: yellow;
+}
+.sty{  
+    background-color: red;
+}
+.sty:hover{
+    
+
+    background-color:blue
+}
+.ghk{
+    background-color: rgb(104, 194, 0);
+}
+.ghk:hover{
+    background-color: rgb(30, 30, 31);
+}
+

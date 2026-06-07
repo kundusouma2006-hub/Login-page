@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sign in</title>
+    <link rel="stylesheet" href="signin.css">
+</head>
+
+<body>
+
+    <div class="outer">
+        <div class="top">
+            <h2>Sign in</h2>
+            <h3>Sign in with your username & password</h3>
+        </div>
+        <form id="101">
+            <div class="container">
+                <p class="user">Your username</p>
+                <input type="text" placeholder="username" name="username" id="102">
+                <p class="word"> Your password</p>
+                <input type="password" placeholder="password" name="password" id="103">
+
+
+                <p class="pass">forgot password ?</p>
+
+                <button>Login</button>
+                <p class="gh">Not a member?Register here</p>
+
+            </div>
+        </form>
+    </div>
+    <script>
+        const myform = document.getElementById("101");
+        myform.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const username = document.getElementById("102");
+            const password = document.getElementById("103");
+            if (username.value == 7363017073 && password.value == 1234) {
+                window.location.href = ("question.html");
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
